@@ -13,7 +13,11 @@
         <main>
             <section class="task-list">
                 <h2>Tasks</h2>
-                <ul>
+                <div class="add-task">
+                    <input type="text" id="taskInput" placeholder="Add a new task . . .">
+                    <button id="addTaskBtn">Add</button>
+                </div>
+                <ul id="taskUl">
                     <li class="task">Buy groceries</li>
                     <li class="task">Finish MERN stack project</li>
                     <li class="task">Read ESP32 documentation</li>
@@ -29,5 +33,6 @@
                 </div>
             </section>
         </main>
+        <script src="script.js"></script>
     </body>
 </html>
